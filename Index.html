@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Admission Management System</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background: #f4f7fb;
+    }
+
+    header {
+      background: #123b68;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    header h1 {
+      font-size: 1.35rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      padding: 70px 8%;
+      color: white;
+      background: linear-gradient(120deg, #123b68, #2878b8);
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 24px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 6px;
+      background: #f5b942;
+      color: #172033;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      width: min(1100px, 90%);
+      margin: 40px auto;
+    }
+
+    section {
+      margin-bottom: 42px;
+    }
+
+    section h2 {
+      color: #123b68;
+      margin-bottom: 16px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(15, 40, 70, 0.08);
+    }
+
+    .card h3 {
+      color: #2878b8;
+      margin-bottom: 8px;
+    }
+
+    .form-box {
+      max-width: 650px;
+      background: white;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(15, 40, 70, 0.08);
+    }
+
+    label {
+      display: block;
+      margin: 12px 0 5px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      font: inherit;
+    }
+
+    button {
+      margin-top: 16px;
+      border: 0;
+      cursor: pointer;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      background: #123b68;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>College Admission Portal</h1>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#programs">Programs</a>
+      <a href="#admission">Admission</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Start Your Future Here</h2>
+    <p>
+      Explore our academic programs and submit your application through the
+      College Admission Management System.
+    </p>
+    <a class="button" href="#admission">Apply for Admission</a>
+  </section>
+
+  <main>
+    <section id="programs">
+      <h2>Available Programs</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Bachelor of Computer Science</h3>
+          <p>Learn programming, software development, databases, and more.</p>
+        </article>
+
+        <article class="card">
+          <h3>Bachelor of Business Administration</h3>
+          <p>Build skills in management, finance, marketing, and leadership.</p>
+        </article>
+
+        <article class="card">
+          <h3>Bachelor of Arts</h3>
+          <p>Explore humanities, communication, culture, and social sciences.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="admission">
+      <h2>Admission Application</h2>
+      <form class="form-box" action="#" method="post">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="program">Choose a program</label>
+        <select id="program" name="program" required>
+          <option value="">Select a program</option>
+          <option value="computer-science">Computer Science</option>
+          <option value="business">Business Administration</option>
+          <option value="arts">Arts</option>
+        </select>
+
+        <label for="message">Additional information</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button class="button" type="submit">Submit Application</button>
+      </form>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Admissions</h2>
+      <p>Email: admissions@example.edu</p>
+      <p>Phone: +1 234 567 8900</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 College Admission Management System</p>
+  </footer>
+
+</body>
+</html>
